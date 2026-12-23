@@ -1,8 +1,8 @@
 # Steady Harbor Equities
 
-[![license](https://img.shields.io/github/license/myfufufafa/predicted-stocks-week-01-entry)](LICENSE)
-[![python](https://img.shields.io/badge/python-3.13-blue)](main.py)
-[![venue](https://img.shields.io/badge/venue-predicted.gg%20paper-green)](https://predicted.gg)
+[![make.fun](https://img.shields.io/badge/make.fun-predicted--stocks--week--01-blue)](https://make.fun/bounty/predicted-stocks-week-01)
+[![python](https://img.shields.io/badge/python-3.13%20stdlib%20only-green)](https://www.python.org/downloads/)
+[![license](https://img.shields.io/badge/license-MIT-lightgrey)](LICENSE)
 
 A conservative live US equities paper book for the make.fun
 predicted-stocks-week-01 race: five NYSE sessions, ranked by
